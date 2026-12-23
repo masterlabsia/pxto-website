@@ -71,6 +71,23 @@ architecture; the pages must not be published until clearance is granted**
 The contact endpoint path is an implementation detail for `../technical/`. It
 must be server-side: credentials are never exposed in the frontend (§39.8, §44).
 
+### 1.3 Aplicação externa por proxy
+
+Decidido em 23/12/2026 pelo responsável.
+
+| Rota | O que é | Origem | Indexável |
+| --- | --- | --- | --- |
+| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Site próprio no Netlify (`meu-giro.netlify.app`), repositório `masterlabsia/meu-giro` | Ainda não está no `sitemap.ts` |
+
+- **Não é um case.** É uma ferramenta da PXTO, sem cliente. Não entra em
+  `src/content/projects/`, não tem flag `published` e não aparece no índice de
+  `/projetos`.
+- **O slug `meu-giro` fica reservado** em `/projetos/[slug]`: nenhum projeto pode usar.
+- **Como funciona:** duas regras de proxy (`status = 200`, `force = true`) no
+  `netlify.toml`. O Next não serve essa rota. Deploy do meu-giro não passa pela CI
+  deste repositório, e deploy daqui não mexe nele.
+- **Banda:** o tráfego do meu-giro conta na mesma conta do Netlify que este site.
+
 ---
 
 ## 2. Hierarchy
