@@ -3,12 +3,15 @@ slug: gestao-de-contratos
 title: Gestão de contratos
 category: Sistema interno / Integração
 solutions: [Integrações, Software]
-published: true
+published: false
 featured: true
 order: 1
 ---
 
 # Gestão de contratos
+
+> **Fora do ar desde 23/12/2026**, por decisão da PXTO, para ser melhorado. O
+> registro e o código ficam; volta com `published: true`.
 
 > **Registro editorial. NÃO PUBLICADO.** Só conteúdo liberado é copiado para
 > `src/content/projects/gestao-de-contratos.ts` (PROJECT_FRAMEWORK 1.1).

@@ -2,6 +2,7 @@ import { ProjectSchema, type Project, type SolutionSlug } from "../schemas";
 import { furnitureVisualization } from "./furniture-visualization";
 import { aiInteriorDesigner } from "./ai-interior-designer";
 import { gestaoDeContratos } from "./gestao-de-contratos";
+import { meuGiro } from "./meu-giro";
 
 /**
  * The content access layer. This is the CMS migration seam
@@ -15,6 +16,7 @@ const all: Project[] = [
   furnitureVisualization,
   aiInteriorDesigner,
   gestaoDeContratos,
+  meuGiro,
 ].map((p) =>
   ProjectSchema.parse(p),
 );
