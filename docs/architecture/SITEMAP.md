@@ -77,11 +77,12 @@ Decidido em 23/12/2026 pelo responsável.
 
 | Rota | O que é | Origem | Indexável |
 | --- | --- | --- | --- |
-| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Arquivo estático `public/projetos/meu-giro/index.html`, gerado no repositório `masterlabsia/meu-giro` | Ainda não está no `sitemap.ts` |
+| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Arquivo estático `public/projetos/meu-giro/index.html`, gerado no repositório `masterlabsia/meu-giro` | Sim, pelo `published` do registro |
 
-- **Não é um case.** É uma ferramenta da PXTO, sem cliente. Não entra em
-  `src/content/projects/`, não tem flag `published` e não aparece no índice de
-  `/projetos`.
+- **Aparece em `/projetos` como projeto** desde o PR do card, com registro em
+  `src/content/projects/meu-giro.ts` (`published: true`). O card leva a esta rota,
+  que entrega o app. A página de case que o `[slug]` geraria fica escondida pela
+  regra do `netlify.toml`. Registro editorial em `docs/projects/meu-giro.md`.
 - **O slug `meu-giro` fica reservado** em `/projetos/[slug]`: nenhum projeto pode usar.
 - **Como funciona:** o Next não serve essa rota. Duas regras no `netlify.toml`
   (`status = 200`, `force = true`) entregam o arquivo estático de `public/`.
