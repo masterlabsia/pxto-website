@@ -89,3 +89,13 @@ See `DESIGN_SYSTEM.md` Part V for the full list. Highest priority:
 
 Breakpoint values are now specified (`DESIGN_SYSTEM.md` Part I.9) using the
 standard set, since §34 names the tiers but not the numbers.
+
+## Skill de identidade visual
+
+A versão portátil deste sistema, para outros projetos da PXTO, está em
+`.claude/skills/pxto-identidade-visual/`: regras em `SKILL.md`, receitas em
+`reference.md`, e `tokens.css`, `tailwind-theme.css` e `logo.svg` em `assets/`.
+
+**Mudou um token em `src/styles/globals.css` ou o logo? Atualize a skill no mesmo
+PR.** O site é a fonte da verdade, e uma skill desatualizada espalha o valor antigo
+para todos os projetos que a usam.

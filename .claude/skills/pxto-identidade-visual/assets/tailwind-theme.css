@@ -1,0 +1,86 @@
+/*
+ * PXTO. Tema para projetos com Tailwind v4.
+ *
+ * Importe depois de tokens.css:
+ *   @import "tailwindcss";
+ *   @import "./tokens.css";
+ *   @import "./tailwind-theme.css";
+ *
+ * Gera as mesmas classes do pxto-website: bg-ground, text-ink, border-rule,
+ * bg-accent, text-6xl, rounded-xl, duration-fast, ease-out, max-w-content...
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme inline {
+  --color-ground: var(--pxto-ground);
+  --color-ground-subtle: var(--pxto-ground-subtle);
+  --color-surface: var(--pxto-surface);
+  --color-ink: var(--pxto-ink);
+  --color-ink-secondary: var(--pxto-ink-secondary);
+  --color-ink-disabled: var(--pxto-ink-disabled);
+  --color-rule: var(--pxto-rule);
+  --color-rule-strong: var(--pxto-rule-strong);
+  --color-accent: var(--pxto-accent);
+  --color-accent-hover: var(--pxto-accent-hover);
+  --color-accent-contrast: var(--pxto-accent-contrast);
+  --color-success: var(--pxto-success);
+  --color-danger: var(--pxto-danger);
+  --color-glow: var(--pxto-glow);
+  --color-scrim: var(--pxto-scrim);
+
+  --font-sans: var(--pxto-font-sans);
+  --font-mono: var(--pxto-font-mono);
+
+  --text-2xs: var(--pxto-text-2xs);
+  --text-2xs--line-height: var(--pxto-text-2xs-lh);
+  --text-2xs--letter-spacing: var(--pxto-text-2xs-ls);
+  --text-xs: var(--pxto-text-xs);
+  --text-xs--line-height: var(--pxto-text-xs-lh);
+  --text-xs--letter-spacing: var(--pxto-text-xs-ls);
+  --text-sm: var(--pxto-text-sm);
+  --text-sm--line-height: var(--pxto-text-sm-lh);
+  --text-base: var(--pxto-text-base);
+  --text-base--line-height: var(--pxto-text-base-lh);
+  --text-lg: var(--pxto-text-lg);
+  --text-lg--line-height: var(--pxto-text-lg-lh);
+  --text-xl: var(--pxto-text-xl);
+  --text-xl--line-height: var(--pxto-text-xl-lh);
+  --text-xl--letter-spacing: var(--pxto-text-xl-ls);
+  --text-2xl: var(--pxto-text-2xl);
+  --text-2xl--line-height: var(--pxto-text-2xl-lh);
+  --text-2xl--letter-spacing: var(--pxto-text-2xl-ls);
+  --text-3xl: var(--pxto-text-3xl);
+  --text-3xl--line-height: var(--pxto-text-3xl-lh);
+  --text-3xl--letter-spacing: var(--pxto-text-3xl-ls);
+  --text-4xl: var(--pxto-text-4xl);
+  --text-4xl--line-height: var(--pxto-text-4xl-lh);
+  --text-4xl--letter-spacing: var(--pxto-text-4xl-ls);
+  --text-5xl: var(--pxto-text-5xl);
+  --text-5xl--line-height: var(--pxto-text-5xl-lh);
+  --text-5xl--letter-spacing: var(--pxto-text-5xl-ls);
+  --text-6xl: var(--pxto-text-6xl);
+  --text-6xl--line-height: var(--pxto-text-6xl-lh);
+  --text-6xl--letter-spacing: var(--pxto-text-6xl-ls);
+  --text-7xl: var(--pxto-text-7xl);
+  --text-7xl--line-height: var(--pxto-text-7xl-lh);
+  --text-7xl--letter-spacing: var(--pxto-text-7xl-ls);
+
+  --spacing: var(--pxto-space);
+
+  --radius-sm: var(--pxto-radius-sm);
+  --radius-md: var(--pxto-radius-md);
+  --radius-lg: var(--pxto-radius-lg);
+  --radius-xl: var(--pxto-radius-xl);
+
+  --container-prose: var(--pxto-container-prose);
+  --container-content: var(--pxto-container-content);
+  --container-wide: var(--pxto-container-wide);
+
+  --duration-fast: var(--pxto-duration-fast);
+  --duration-base: var(--pxto-duration-base);
+  --duration-slow: var(--pxto-duration-slow);
+  --ease-out: var(--pxto-ease-out);
+
+  --shadow-overlay: var(--pxto-shadow-overlay);
+}

@@ -1,0 +1,150 @@
+/*
+ * PXTO. Tokens de identidade visual, em CSS puro.
+ *
+ * Cópia portátil de src/styles/globals.css do pxto-website. Serve para qualquer
+ * projeto, com ou sem framework. Se divergir do site, o site vence: atualize
+ * este arquivo a partir de lá.
+ *
+ * Uso: copie para o projeto e importe antes de qualquer outro CSS. Componentes
+ * leem só as variáveis semânticas abaixo, nunca um hex solto.
+ */
+
+/* ---------- Tema claro (padrão) ---------- */
+:root {
+  --pxto-ground: #ffffff;
+  --pxto-ground-subtle: #f3f3f4;
+  --pxto-surface: #ffffff;
+  --pxto-ink: #1a1c1c;
+  --pxto-ink-secondary: #5e5e5e;
+  --pxto-ink-disabled: #848484;
+  --pxto-rule: #e5e5e5;
+  --pxto-rule-strong: #c6c6c6;
+  --pxto-accent: #000000;
+  --pxto-accent-hover: #1b1b1b;
+  --pxto-accent-contrast: #ffffff;
+  --pxto-success: #1a7f4b;
+  --pxto-danger: #b42318;
+  --pxto-glow: #6366f1;
+  --pxto-glow-strength: 0.5;
+  --pxto-brand-x: #308459; /* só o "x" do logo. Nunca em texto, botão ou fundo */
+  --pxto-shadow-overlay: 0 8px 24px rgb(17 18 20 / 0.1);
+
+  /* Tipografia. Carregue Manrope e JetBrains Mono do próprio domínio. */
+  --pxto-font-sans: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --pxto-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Escala de tipo: tamanho / altura de linha / tracking */
+  --pxto-text-2xs: 0.6875rem; --pxto-text-2xs-lh: 1.45; --pxto-text-2xs-ls: 0.02em;
+  --pxto-text-xs: 0.75rem;    --pxto-text-xs-lh: 1.5;   --pxto-text-xs-ls: 0.01em;
+  --pxto-text-sm: 0.875rem;   --pxto-text-sm-lh: 1.55;
+  --pxto-text-base: 1rem;     --pxto-text-base-lh: 1.6;
+  --pxto-text-lg: 1.125rem;   --pxto-text-lg-lh: 1.6;
+  --pxto-text-xl: 1.25rem;    --pxto-text-xl-lh: 1.45;  --pxto-text-xl-ls: -0.005em;
+  --pxto-text-2xl: 1.5rem;    --pxto-text-2xl-lh: 1.35; --pxto-text-2xl-ls: -0.01em;
+  --pxto-text-3xl: 1.875rem;  --pxto-text-3xl-lh: 1.25; --pxto-text-3xl-ls: -0.015em;
+  --pxto-text-4xl: 2.375rem;  --pxto-text-4xl-lh: 1.15; --pxto-text-4xl-ls: -0.02em;
+  --pxto-text-5xl: 3rem;      --pxto-text-5xl-lh: 1.1;  --pxto-text-5xl-ls: -0.025em;
+  --pxto-text-6xl: 3.5rem;    --pxto-text-6xl-lh: 1.05; --pxto-text-6xl-ls: -0.03em;
+  --pxto-text-7xl: 4.5rem;    --pxto-text-7xl-lh: 1.05; --pxto-text-7xl-ls: -0.03em;
+
+  /* Espaço: base 4px. Use múltiplos: calc(var(--pxto-space) * n) */
+  --pxto-space: 0.25rem;
+
+  /* Raios: botão é pílula, contêiner de seção 20px, input 4px, modal 12px */
+  --pxto-radius-sm: 0.25rem;
+  --pxto-radius-md: 0.5rem;
+  --pxto-radius-lg: 0.75rem;
+  --pxto-radius-xl: 1.25rem;
+  --pxto-radius-pill: 9999px;
+
+  /* Contêineres */
+  --pxto-container-prose: 68ch;
+  --pxto-container-content: 70rem;
+  --pxto-container-wide: 75rem;
+
+  /* Movimento */
+  --pxto-duration-fast: 120ms;
+  --pxto-duration-base: 160ms;
+  --pxto-duration-slow: 180ms;
+  --pxto-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Véu sobre foto: cor do próprio tema, 72%. Não reduza sem medir contraste */
+  --pxto-scrim: color-mix(in srgb, var(--pxto-ground) 72%, transparent);
+}
+
+/* ---------- Tema escuro ---------- */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --pxto-ground: #141313;
+    --pxto-ground-subtle: #1c1b1b;
+    --pxto-surface: #201f1f;
+    --pxto-ink: #e5e2e1;
+    --pxto-ink-secondary: #c7c6c6;
+    --pxto-ink-disabled: #6b6b6b;
+    --pxto-rule: #333232;
+    --pxto-rule-strong: #444748;
+    --pxto-accent: #ffffff;
+    --pxto-accent-hover: #e2e2e2;
+    --pxto-accent-contrast: #141313;
+    --pxto-success: #4ade80;
+    --pxto-danger: #ff6b5e;
+    --pxto-glow-strength: 1;
+    --pxto-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.45);
+  }
+}
+
+[data-theme="dark"] {
+  --pxto-ground: #141313;
+  --pxto-ground-subtle: #1c1b1b;
+  --pxto-surface: #201f1f;
+  --pxto-ink: #e5e2e1;
+  --pxto-ink-secondary: #c7c6c6;
+  --pxto-ink-disabled: #6b6b6b;
+  --pxto-rule: #333232;
+  --pxto-rule-strong: #444748;
+  --pxto-accent: #ffffff;
+  --pxto-accent-hover: #e2e2e2;
+  --pxto-accent-contrast: #141313;
+  --pxto-success: #4ade80;
+  --pxto-danger: #ff6b5e;
+  --pxto-glow-strength: 1;
+  --pxto-shadow-overlay: 0 8px 24px rgb(0 0 0 / 0.45);
+}
+
+/* ---------- Base ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background-color: var(--pxto-ground);
+  color: var(--pxto-ink);
+  font-family: var(--pxto-font-sans);
+  font-size: var(--pxto-text-base);
+  line-height: var(--pxto-text-base-lh);
+  font-synthesis-weight: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--pxto-accent);
+  outline-offset: 2px;
+  border-radius: var(--pxto-radius-sm);
+}
+
+::selection {
+  background-color: var(--pxto-accent);
+  color: var(--pxto-accent-contrast);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
