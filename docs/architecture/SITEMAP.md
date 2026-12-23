@@ -77,7 +77,7 @@ Decidido em 23/12/2026 pelo responsável.
 
 | Rota | O que é | Origem | Indexável |
 | --- | --- | --- | --- |
-| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Site próprio no Netlify (`meu-giro.netlify.app`), repositório `masterlabsia/meu-giro` | Ainda não está no `sitemap.ts` |
+| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Site próprio no Netlify, endereço a confirmar (`meu-giro.netlify.app` é de outro site, não usar), repositório `masterlabsia/meu-giro` | Ainda não está no `sitemap.ts` |
 
 - **Não é um case.** É uma ferramenta da PXTO, sem cliente. Não entra em
   `src/content/projects/`, não tem flag `published` e não aparece no índice de
