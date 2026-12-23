@@ -12,7 +12,7 @@ const BASE = process.argv[2] ?? "http://localhost:5000";
 const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/automacao",
   "/solucoes/software", "/solucoes/sites", "/projetos",
-  "/projetos/gestao-de-contratos", "/projetos/furniture-visualization",
+  "/projetos/furniture-visualization",
   "/projetos/ai-interior-designer", "/sobre", "/contato",
 ];
 
