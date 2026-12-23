@@ -71,6 +71,27 @@ architecture; the pages must not be published until clearance is granted**
 The contact endpoint path is an implementation detail for `../technical/`. It
 must be server-side: credentials are never exposed in the frontend (§39.8, §44).
 
+### 1.3 App meu-giro
+
+Decidido em 23/12/2026 pelo responsável.
+
+| Rota | O que é | Origem | Indexável |
+| --- | --- | --- | --- |
+| `/projetos/meu-giro` | App meu-giro: a pessoa monta as viagens do ano e gera um vídeo 9:16 no navegador | Arquivo estático `public/projetos/meu-giro/index.html`, gerado no repositório `masterlabsia/meu-giro` | Ainda não está no `sitemap.ts` |
+
+- **Não é um case.** É uma ferramenta da PXTO, sem cliente. Não entra em
+  `src/content/projects/`, não tem flag `published` e não aparece no índice de
+  `/projetos`.
+- **O slug `meu-giro` fica reservado** em `/projetos/[slug]`: nenhum projeto pode usar.
+- **Como funciona:** o Next não serve essa rota. Duas regras no `netlify.toml`
+  (`status = 200`, `force = true`) entregam o arquivo estático de `public/`.
+- **Cabeçalhos:** arquivo de `public/` sai do CDN do Netlify sem os cabeçalhos de
+  segurança do `next.config.ts`. O app não tem login nem envia dados: as cidades
+  ficam no aparelho de quem usa.
+- **Atualizar:** no repositório do meu-giro, `node build.js`, e copiar
+  `dist/index.html` para `public/projetos/meu-giro/index.html` num PR deste
+  repositório.
+
 ---
 
 ## 2. Hierarchy
