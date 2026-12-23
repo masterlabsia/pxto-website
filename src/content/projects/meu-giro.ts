@@ -52,6 +52,6 @@ export const meuGiro: Project = {
   },
 
   published: true,
-  featured: false,
-  order: 4,
+  featured: true,
+  order: 1,
 };

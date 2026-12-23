@@ -73,7 +73,9 @@ export const gestaoDeContratos: Project = {
     pending: true,
   },
 
-  published: true,
+  // Fora do ar por decisão da PXTO em 23/12/2026, para ser melhorado. O
+  // conteúdo continua aqui; volta ao ar com published: true.
+  published: false,
   featured: true,
   order: 1,
 };
