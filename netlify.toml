@@ -18,6 +18,18 @@
   # esperado. As chaves reais (NOTION_API_KEY) continuam sob varredura.
   SECRETS_SCAN_OMIT_KEYS = "NEXT_PUBLIC_SITE_URL"
 
-# meu-giro: as regras de proxy para /projetos/meu-giro entram quando o site do
-# meu-giro existir no Netlify com endereco confirmado. O nome meu-giro.netlify.app
-# pertence a outro site, que nao e nosso. Ver docs/architecture/SITEMAP.md 1.3.
+# meu-giro: app estatico de um arquivo so, em public/projetos/meu-giro/index.html,
+# copiado do build de masterlabsia/meu-giro. As duas regras servem esse arquivo nas
+# URLs sem /index.html. `force` porque /projetos/[slug] e rota do Next e responderia
+# 404 antes. Mesmo site, nenhum outro dominio. Ver docs/architecture/SITEMAP.md 1.3.
+[[redirects]]
+  from = "/projetos/meu-giro"
+  to = "/projetos/meu-giro/index.html"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/projetos/meu-giro/"
+  to = "/projetos/meu-giro/index.html"
+  status = 200
+  force = true
