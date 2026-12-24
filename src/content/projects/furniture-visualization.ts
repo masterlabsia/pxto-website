@@ -4,9 +4,8 @@ import type { Project } from "../schemas";
  * Casa Easier. The slug predates the name and is kept because it is permanent
  * (PROJECT_FRAMEWORK 1.2).
  *
- * published: false. No route, no card, no sitemap entry until the
- * PROJECT_FRAMEWORK section 20 checklist is signed by a human. The copy names
- * the client and uses the client's demo images, so it needs written clearance.
+ * Names the client and uses the client's demo images. Clearance was declared by
+ * PXTO on 2026-12-24 and is recorded in the editorial record below.
  *
  * Blocks omitted on purpose:
  *   challenge - not documented by PXTO
@@ -79,7 +78,7 @@ export const furnitureVisualization: Project = {
     },
   },
 
-  published: false,
+  published: true,
   featured: true,
   // Ordered after the integration case, so the portfolio does not open with two
   // AI projects (POSITIONING 15.1).

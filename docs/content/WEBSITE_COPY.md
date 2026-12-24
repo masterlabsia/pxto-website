@@ -39,20 +39,15 @@ figures of any kind · no awards · no certifications · no partners · no reven
 no project or client counts · no performance results · no team size · no founding
 date · no years of experience · no superlatives · no first-person singular.
 
-### Note on the two projects
+### Nota sobre os dois projetos
 
-`STATED BY PXTO` — 2026-08-28:
+Atualizado em 24/12/2026, com o que o responsável informou em sessão:
 
-- **Furniture Visualization** was delivered to a company in the United States.
-  **The client is not identified.** Written at disclosure **Level B — Described**
-  (Project Framework §15.2).
-- **AI Interior Designer** was developed as a delivered solution. **No client
-  narrative is constructed around it** — the copy describes the problem, the
-  approach and the capability, and claims nothing about an engagement.
+- **Casa Easier** (slug `furniture-visualization`): nível A, com nome.
+- **AI Interior Designer**: projeto próprio, sem cliente. O texto não afirma
+  contratação.
 
-Neither project has publication clearance (§20). **This copy is a draft for
-review; neither project page may go live until the Project Framework §20
-checklist is signed.**
+Registro das liberações em `docs/projects/<slug>.md`.
 
 ---
 
@@ -927,19 +922,15 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 
 `DRAFT` — structure per Project Framework §18.
 
-**Card — Furniture Visualization**
-> **Furniture Visualization**
-> Software · IA e geração de imagens
-> Aplicação web que combina a foto de um móvel e a foto de um ambiente para gerar
-> uma visualização realista do móvel naquele espaço.
-> **[Ver projeto]**
+**Card: Casa Easier**
+> **Casa Easier**
+> Software
+> Antes de comprar, a pessoa vê o móvel dentro da foto da própria sala.
 
-**Card — AI Interior Designer**
+**Card: AI Interior Designer**
 > **AI Interior Designer**
-> Software · IA e análise visual
-> Assistente que analisa imagens de ambientes e apoia a criação de propostas de
-> design de interiores.
-> **[Ver projeto]**
+> Software
+> A foto de um ambiente vira ponto de partida para decisões de design.
 
 > **Category axis** follows the recommendation in Project Framework §2.4:
 > capability first, technical nature second. **Not yet approved.** If PXTO keeps
@@ -964,7 +955,7 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 
 > **Reescrito em 24/12/2026**, a pedido do responsável, que informou que este
 > projeto é o da Casa Easier e indicou o Instagram da loja como fonte.
-> **Nível A, com nome. Não pode ser publicado antes do sign-off** do §20
+> **Nível A, com nome.** Publicado em 24/12/2026
 > (registro em `docs/projects/furniture-visualization.md`).
 
 `DRAFT`, exceto o Problema, que mantém a substância `FIXED` do PRD §17.
@@ -1021,11 +1012,12 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 
 # 9. AI Interior Designer — `/projetos/ai-interior-designer`
 
-> `STATED BY PXTO`: developed as a **delivered solution**.
+> **Projeto próprio, sem cliente** (responsável, 24/12/2026).
 > **No client narrative is constructed.** The copy below claims no engagement, no
 > client, no commissioning context — only the problem, the approach and the
 > capability.
-> **This page must not be published before §20 sign-off.**
+> Publicado em 24/12/2026. O registro de runtime usa um texto mais curto que o
+> desta seção: só Resumo, Problema, Solução e Capacidades.
 
 **Metadata** — `DRAFT`
 Title: `AI Interior Designer — PXTO`

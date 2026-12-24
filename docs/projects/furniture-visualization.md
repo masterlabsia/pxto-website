@@ -3,16 +3,15 @@ slug: furniture-visualization
 title: Casa Easier
 category: Simulação de ambientes / Geração de imagens
 solutions: [Software]
-published: false
+published: true
 featured: true
 order: 2
 ---
 
 # Casa Easier (slug `furniture-visualization`)
 
-> **Registro editorial. NÃO PUBLICADO.** Só conteúdo liberado pode ir ao ar
-> (PROJECT_FRAMEWORK 1.1). O registro de runtime está pronto, com
-> `published: false`.
+> **Registro editorial.** Só conteúdo liberado é copiado para o registro de
+> runtime (PROJECT_FRAMEWORK 1.1). `published: true` desde 24/12/2026.
 
 ## Origem
 
@@ -29,13 +28,13 @@ tecnologias" ficam fora das capacidades.
 
 ## Disclosure
 
-**Nível pretendido: A, com nome** (PROJECT_FRAMEWORK 15.2).
+**Nível: A, com nome** (PROJECT_FRAMEWORK 15.2).
 
 | Permissão | Concedida | Fonte | Data |
 | --- | --- | --- | --- |
-| Cliente pode ser nomeado | Só declarada, e para a faixa de Parcerias | `docs/parcerias.md` | 11/11/2026 |
-| Associação pública num case | **A confirmar por escrito** | | |
-| Uso das fotos e do vídeo | **A confirmar por escrito** | | |
+| Cliente pode ser nomeado | Sim, declarada | Responsável, em sessão | 24/12/2026 |
+| Associação pública num case | Sim, declarada | Responsável, em sessão | 24/12/2026 |
+| Uso das fotos e do vídeo | Sim, declarada | Responsável, em sessão | 24/12/2026 |
 | Uso do logo | **Não.** Não aparece na página | | |
 
 ## Mídia
@@ -61,16 +60,20 @@ pessoas, preços e número de seguidores.
 
 - [x] Problema e solução podem ser descritos
 - [x] Confirmado que é o mesmo projeto do registro anterior
-- [ ] Nome do cliente pode ser divulgado num case, por escrito
-- [ ] Imagens e vídeo podem ser utilizados, por escrito
-- [ ] Texto revisado pelo responsável
+- [x] Nome do cliente pode ser divulgado num case (declarado pelo responsável)
+- [x] Imagens e vídeo podem ser utilizados (declarado pelo responsável)
+- [x] Prévia da página vista e aprovada pelo responsável
+- [ ] Comprovante escrito conferido e referenciado aqui (remetente e data)
 - [x] Resultado omitido, porque nada foi liberado
 
 ## Sign-off
 
 ```
 Nível de divulgação:   A
-Liberado por:          ______
-Data:                  ______
-Fonte da autorização:  ______
+Liberado por:          responsável pela PXTO, em sessão
+Data:                  24/12/2026
+Fonte da autorização:  declarada; e-mail em posse do responsável
 ```
+
+Quem preparou este registro **não viu o e-mail**. A confirmação final é do
+responsável, ao mesclar o PR que publica a página.

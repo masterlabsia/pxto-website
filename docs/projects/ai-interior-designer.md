@@ -3,27 +3,26 @@ slug: ai-interior-designer
 title: AI Interior Designer
 category: AI / Computer Vision / Conversational Assistant
 solutions: [Software]
-published: false
+published: true
 featured: true
-order: 2
+order: 3
 ---
 
 # AI Interior Designer
 
-> **Editorial record. NOT PUBLISHED.** Only cleared content is copied into
+> **Registro editorial.** Só conteúdo liberado é copiado para
 > `src/content/projects/ai-interior-designer.ts` (PROJECT_FRAMEWORK 1.1).
 
 ## Disclosure
 
-`STATED BY PXTO`: desenvolvido como uma solução entregue. **Nenhuma narrativa de
-cliente é construída em torno dele.** O registro runtime não afirma engajamento,
-cliente ou contexto de contratação, porque nada disso foi documentado.
+**Projeto próprio, sem cliente** (informado pelo responsável em 24/12/2026; o
+registro anterior dizia "solução entregue"). A página não afirma engajamento,
+cliente nem contratação.
 
 | Permissão | Concedida | Fonte | Data |
 | --- | --- | --- | --- |
-| Cliente pode ser nomeado | **Não aplicável / não confirmado** | | |
-| Logo pode ser usado | **Não** | | |
-| Associação pode ser pública | **Não confirmado** | | |
+| Cliente pode ser nomeado | Não se aplica, não há cliente | Responsável, em sessão | 24/12/2026 |
+| Projeto pode ser público | Sim | Responsável, em sessão | 24/12/2026 |
 
 ## Conteúdo publicado
 
@@ -57,19 +56,18 @@ de IA, e priorizar um case de integração ou automação
 - [x] Problema pode ser descrito
 - [x] Solução pode ser descrita
 - [x] Capacidades podem ser mencionadas
-- [ ] Autorização registrada por escrito
-- [ ] Imagens podem ser utilizadas
-- [ ] Resultados podem ser divulgados
-- [ ] Identificação indireta verificada
+- [x] Autorização de cliente: não se aplica
+- [ ] Capa real entregue (até lá, o espaço de imagem fica marcado como pendente)
+- [x] Resultado omitido, porque nada foi documentado
+- [x] Identificação indireta: não se aplica
 
 ## Sign-off
 
 ```
-Nível de divulgação:   ______
-Liberado por:          ______
-Data:                  ______
-Fonte da autorização:  ______
+Nível de divulgação:   A
+Liberado por:          responsável pela PXTO, em sessão
+Data:                  24/12/2026
+Fonte da autorização:  projeto próprio
 ```
 
-**Estado atual:** `published: false` desde 24/12/2026, porque o checklist **não está
-assinado**. Volta com `published: true` quando a liberação for registrada.
+**Estado atual:** `published: true` desde 24/12/2026.
