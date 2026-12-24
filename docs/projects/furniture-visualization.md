@@ -63,7 +63,7 @@ pessoas, preços e número de seguidores.
 - [x] Nome do cliente pode ser divulgado num case (declarado pelo responsável)
 - [x] Imagens e vídeo podem ser utilizados (declarado pelo responsável)
 - [x] Prévia da página vista e aprovada pelo responsável
-- [ ] Comprovante escrito conferido e referenciado aqui (remetente e data)
+- [ ] Comprovante escrito conferido (o responsável informou um e-mail de setembro de 2026)
 - [x] Resultado omitido, porque nada foi liberado
 
 ## Sign-off
@@ -72,7 +72,7 @@ pessoas, preços e número de seguidores.
 Nível de divulgação:   A
 Liberado por:          responsável pela PXTO, em sessão
 Data:                  24/12/2026
-Fonte da autorização:  declarada; e-mail em posse do responsável
+Fonte da autorização:  declarada; e-mail de setembro de 2026, em posse do responsável
 ```
 
 Quem preparou este registro **não viu o e-mail**. A confirmação final é do
