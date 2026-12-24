@@ -1134,6 +1134,18 @@ first, then composites, then page-specific.
 | **A11y** | Captions where speech exists. Controls keyboard operable. Never autoplay with sound |
 | **Rules** | Lazy loaded, poster image required, respects reduced motion for any autoplay |
 | **Never** | Background video. Autoplay as decoration |
+| **Implementação** | `src/components/ui/Video.tsx`, desde 24/12/2026. Quadro quadrado, `preload="none"`, sem faixa de áudio, descrição como nome acessível e legenda. Usado só na seção Demonstração da página de projeto |
+
+### CompareSlider
+
+| | |
+| --- | --- |
+| **Purpose** | Mostrar antes e depois do mesmo enquadramento, com uma divisória que se arrasta. Pedido pelo responsável em 24/12/2026 |
+| **Anatomy** | Duas imagens sobrepostas, divisória de 2px com alça de 44px, `input type="range"` nativo por cima, legenda abaixo. Proporção 4:3 no celular e 2:1 a partir de `md` |
+| **States** | default (metade), dragging, focus-visible |
+| **A11y** | Rótulo e valor anunciados. Setas movem 5%, Home e End vão às pontas. O toque vertical continua rolando a página |
+| **Rules** | As duas imagens têm a mesma dimensão e o mesmo enquadramento. Só na página de projeto, no lugar da capa. O movimento é só o do usuário |
+| **Never** | Animação automática da divisória. Texto sobre a imagem. Par que não seja saída real do projeto |
 
 ## Tier 2. Form
 

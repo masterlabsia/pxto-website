@@ -201,7 +201,7 @@ before the first component is generated, not after.
 - **Server Actions** for the contact form, so no API layer exists for a single
   endpoint. See §13.
 
-**Client Component boundaries.** Four were expected at launch (six exist today, see the 11/11/2026 note): the navbar
+**Client Component boundaries.** Four were expected at launch (seven exist today, see the 11/11/2026 note, plus `CompareSlider` since 24/12/2026): the navbar
 menu toggle, the contact form, the DefinedTerm control, and the theme toggle if
 one ships. Each is a leaf. Layouts and pages stay on the server.
 

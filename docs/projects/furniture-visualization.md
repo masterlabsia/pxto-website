@@ -1,73 +1,76 @@
 ---
 slug: furniture-visualization
-title: Furniture Visualization
-category: AI / Web App / Image Generation
+title: Casa Easier
+category: Simulação de ambientes / Geração de imagens
 solutions: [Software]
-published: true
+published: false
 featured: true
-order: 1
+order: 2
 ---
 
-# Furniture Visualization
+# Casa Easier (slug `furniture-visualization`)
 
-> **Editorial record. NOT PUBLISHED.** Only cleared content is copied into
-> `src/content/projects/furniture-visualization.ts` (PROJECT_FRAMEWORK 1.1).
+> **Registro editorial. NÃO PUBLICADO.** Só conteúdo liberado pode ir ao ar
+> (PROJECT_FRAMEWORK 1.1). O registro de runtime está pronto, com
+> `published: false`.
+
+## Origem
+
+Em 24/12/2026 o responsável informou, em sessão, que este projeto é o da Casa
+Easier, que o fez e que criou a ferramenta de IA. Indicou como fonte o Instagram
+público da loja, `@casaeasier`.
+
+**Esclarecido pelo responsável em 24/12/2026:** é o mesmo projeto do registro
+anterior, e o produto opera no Brasil.
+
+**A confirmar:** se o projeto pode ser descrito como aplicação web. Até lá o texto diz
+"simulador", e "Desenvolvimento de aplicações web" e "Integração de diferentes
+tecnologias" ficam fora das capacidades.
 
 ## Disclosure
 
-**Level: B, Described** (PROJECT_FRAMEWORK 15.2).
-
-`STATED BY PXTO`: entregue para uma empresa nos Estados Unidos. **O cliente não
-é identificado.** PRD 17.1: "O nome do cliente não deve ser utilizado sem
-autorização."
+**Nível pretendido: A, com nome** (PROJECT_FRAMEWORK 15.2).
 
 | Permissão | Concedida | Fonte | Data |
 | --- | --- | --- | --- |
-| Cliente pode ser nomeado | **Não** | PRD 17.1 | |
-| Logo pode ser usado | **Não** | idem | |
-| Associação pode ser pública | **Não confirmado** | | |
+| Cliente pode ser nomeado | Só declarada, e para a faixa de Parcerias | `docs/parcerias.md` | 11/11/2026 |
+| Associação pública num case | **A confirmar por escrito** | | |
+| Uso das fotos e do vídeo | **A confirmar por escrito** | | |
+| Uso do logo | **Não.** Não aparece na página | | |
 
-**Identificação indireta (14.5):** o registro runtime atualmente **não menciona
-o país nem o setor**. A referência aos Estados Unidos e ao setor de mobiliário
-existe no rascunho de copy e continua marcada `⚠ CONFIRMAR`: mesmo país e setor
-são atributos do cliente e exigem liberação sob PRD 20.
+## Mídia
 
-## Conteúdo publicado
+Baixada do Instagram em 24/12/2026, com o login e o pedido do responsável.
 
-Vem de PRD 17. Resumo, problema e solução são do próprio PRD.
+| Arquivo | Post | Tratamento |
+| --- | --- | --- |
+| `cover.avif` (só no card) | `/p/Da3ss-AEdO0/`, slide 2 | Só o par de cima |
+| `comparacao-antes.avif`, `comparacao-depois.avif` | `/p/DWHm-xpESi-/`, slide 2 | Corte sem as etiquetas, 1080x496, com a simulação alinhada à foto original |
+| `rack.avif` | `/p/DWHm-xpESi-/`, slide 4 | Corte sem as etiquetas, 1016x1016 |
+| `demonstracao.mp4` e poster | `/reel/DaOPN42xPx_/` | **Áudio removido**: a trilha é música comercial |
 
-| Bloco | Estado |
-| --- | --- |
-| Resumo | Publicado. PRD 17 |
-| Problema | Publicado. PRD 17 |
-| Solução | Publicado. PRD 17 |
-| Contexto | **Omitido.** Não documentado |
-| Desafio | **Omitido.** Não documentado |
-| Como funciona | **Omitido.** O fluxo de PRD 17 existe mas as descrições de etapa são rascunho não confirmado |
-| Capacidades | Publicado. São as capacidades do "Objetivo do case" (PRD 17), **não uma stack confirmada** |
-| Resultado | **Omitido.** Nada documentado, nada liberado |
-| Capa e galeria | **Pendentes.** Nenhum ativo entregue |
+**São imagens de demonstração** que os sócios usam como portfólio, não fotos de
+clientes da loja (informado pelo responsável em 24/12/2026). Por isso a etiqueta
+"Imagem do Cliente", gravada na arte, foi cortada dos dois pares.
+
+**Deixados de fora:** o par do painel de TV (a janela mostra os prédios
+vizinhos), a conversa de WhatsApp com o nome da cliente, reels de outros perfis,
+pessoas, preços e número de seguidores.
 
 ## Checklist de publicação (PROJECT_FRAMEWORK 20)
 
-- [x] Problema pode ser descrito
-- [x] Solução pode ser descrita
-- [x] Capacidades podem ser mencionadas
-- [ ] Nome do cliente pode ser divulgado (**não**)
-- [ ] Autorização registrada por escrito
-- [ ] Imagens podem ser utilizadas
-- [ ] Resultados podem ser divulgados
-- [ ] Identificação indireta verificada
-- [x] Nível de divulgação atribuído: B
+- [x] Problema e solução podem ser descritos
+- [x] Confirmado que é o mesmo projeto do registro anterior
+- [ ] Nome do cliente pode ser divulgado num case, por escrito
+- [ ] Imagens e vídeo podem ser utilizados, por escrito
+- [ ] Texto revisado pelo responsável
+- [x] Resultado omitido, porque nada foi liberado
 
 ## Sign-off
 
 ```
-Nível de divulgação:   B
+Nível de divulgação:   A
 Liberado por:          ______
 Data:                  ______
 Fonte da autorização:  ______
 ```
-
-**Estado atual:** `published: true` a pedido da PXTO nesta sessão. O checklist
-**não está assinado**. Registrar a liberação antes de conectar o domínio.

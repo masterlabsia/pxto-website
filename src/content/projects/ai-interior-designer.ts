@@ -35,7 +35,7 @@ export const aiInteriorDesigner: Project = {
     pending: true,
   },
 
-  published: true,
+  published: false,
   featured: true,
   order: 3,
 };

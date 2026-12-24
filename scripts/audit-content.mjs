@@ -12,8 +12,8 @@ const BASE = process.argv[2] ?? "http://localhost:5000";
 const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/automacao",
   "/solucoes/software", "/solucoes/sites", "/projetos",
-  "/projetos/furniture-visualization",
-  "/projetos/ai-interior-designer", "/sobre", "/contato",
+  // Só projetos publicados têm rota. Ao publicar um projeto, inclua a rota aqui.
+  "/projetos/meu-giro", "/sobre", "/contato",
 ];
 
 /** PRD 7 and BRAND_FOUNDATION 13. Word-boundary matched. */
@@ -33,7 +33,7 @@ const BANNED_CTA = ["saiba mais", "clique aqui", "solicite agora"];
  * seção `[data-partners]`. Fora dela, e para qualquer outro nome da lista abaixo,
  * o bloqueio continua. Registro em docs/parcerias.md.
  */
-const AUTHORIZED_PARTNERS = ["Play9ContentGroup", "Casaeaser"];
+const AUTHORIZED_PARTNERS = ["Play9ContentGroup", "Casa Easier"];
 
 /** Confidential client material that must never surface. */
 const CONFIDENTIAL = [

@@ -3,7 +3,7 @@ slug: ai-interior-designer
 title: AI Interior Designer
 category: AI / Computer Vision / Conversational Assistant
 solutions: [Software]
-published: true
+published: false
 featured: true
 order: 2
 ---
@@ -71,5 +71,5 @@ Data:                  ______
 Fonte da autorização:  ______
 ```
 
-**Estado atual:** `published: true` a pedido da PXTO nesta sessão. O checklist
-**não está assinado**. Registrar a liberação antes de conectar o domínio.
+**Estado atual:** `published: false` desde 24/12/2026, porque o checklist **não está
+assinado**. Volta com `published: true` quando a liberação for registrada.

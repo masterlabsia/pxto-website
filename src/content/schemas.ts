@@ -46,6 +46,27 @@ export const ImageSchema = z.object({
 });
 export type PxtoImage = z.infer<typeof ImageSchema>;
 
+/** Project demonstration video. PROJECT_FRAMEWORK 13. */
+export const VideoSchema = z.object({
+  src: z.string().min(1),
+  /** Accessible name and visible caption. Says what the video shows. */
+  description: z.string().min(1),
+  /** Required: the page must work without playing the video. */
+  poster: ImageSchema,
+});
+export type PxtoVideo = z.infer<typeof VideoSchema>;
+
+/** Before and after of the same frame. Both images share size and framing. */
+export const ComparisonSchema = z
+  .object({
+    before: ImageSchema.extend({ caption: z.string().min(1) }),
+    after: ImageSchema.extend({ caption: z.string().min(1) }),
+  })
+  .refine((c) => c.before.width === c.after.width && c.before.height === c.after.height, {
+    message: "Before and after need the same dimensions, or the frame jumps while dragging.",
+  });
+export type PxtoComparison = z.infer<typeof ComparisonSchema>;
+
 /**
  * Diagrama. Geometria declarada como DADO, nunca como path solto.
  *
@@ -152,6 +173,9 @@ export const ProjectSchema = z
 
     coverImage: ImageSchema,
     gallery: z.array(ImageSchema).optional(),
+    video: VideoSchema.optional(),
+    /** Replaces the cover at the top of the project page. Cards keep the cover. */
+    comparison: ComparisonSchema.optional(),
 
     /** Requires a signed disclosure checklist. FRAMEWORK 20. */
     published: z.boolean(),

@@ -14,13 +14,13 @@ o registro, nunca liberar.
 | Empresa | Como aparece no site | Relação | Autorização | Logo | Citada desde |
 | --- | --- | --- | --- | --- | --- |
 | Play9ContentGroup | `Play9ContentGroup`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 11/11/2026. **Comprovante escrito: a anexar** | Não | 11/11/2026 |
-| Casaeaser | `Casaeaser`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 11/11/2026. **Comprovante escrito: a anexar** | Não | 11/11/2026 |
+| Casa Easier | `Casa Easier`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 11/11/2026. **Comprovante escrito: a anexar** | Não | 11/11/2026 |
 
 ## Pendências do responsável
 
 1. **Anexar ou referenciar o comprovante escrito** de cada autorização (e-mail ou contrato) nesta
    tabela. Hoje a autorização foi só declarada em sessão, e a regra pede o escrito.
-2. **Confirmar a grafia oficial** de cada nome. Estão como o responsável digitou, e se o nome
+2. **Confirmar a grafia oficial** da Play9ContentGroup (a de Casa Easier foi corrigida em 24/12/2026, era "Casaeaser"). Está como o responsável digitou, e se o nome
    oficial tem espaço, acento ou símbolo, o ajuste é uma linha em `src/content/parcerias.ts`.
 3. **Definir o tipo de relação** (cliente, parceira, outra). Enquanto isso o site diz apenas
    "Parcerias" e nada mais sobre a relação.
