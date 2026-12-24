@@ -5,11 +5,14 @@ import { Container } from "@/components/ui/Container";
 import { Heading } from "@/components/ui/Heading";
 import { Badge } from "@/components/ui/Badge";
 import { ImageSlot } from "@/components/ui/ImageSlot";
+import { CompareSlider } from "@/components/ui/CompareSlider";
+import { Video } from "@/components/ui/Video";
 import { ProjectBlocks } from "@/components/content/ProjectBlocks";
 import { ProjectCard } from "@/components/ui/ProjectCard";
 import { CTA } from "@/components/ui/CTA";
 import { PageEvent } from "@/components/analytics/PageEvent";
 import { JsonLd, creativeWorkJsonLd, breadcrumbJsonLd } from "@/lib/jsonld";
+import { cn } from "@/lib/cn";
 import { buildMetadata } from "@/lib/metadata";
 import { getProject, getPublishedProjects } from "@/content/projects";
 import { getSolution } from "@/content/solutions";
@@ -46,6 +49,8 @@ export default async function ProjectPage({ params }: Params) {
 
   const capability = project.solutions[0];
   const capabilityName = capability ? getSolution(capability)?.name : undefined;
+  const gallery = project.gallery ?? [];
+  const demoCount = gallery.length + (project.video ? 1 : 0);
   const others = getPublishedProjects().filter((p) => p.slug !== project.slug);
 
   return (
@@ -77,7 +82,9 @@ export default async function ProjectPage({ params }: Params) {
           </div>
 
           <div className="mt-10 lg:mt-12">
-            {project.coverImage.pending ? (
+            {project.comparison ? (
+              <CompareSlider comparison={project.comparison} />
+            ) : project.coverImage.pending ? (
               <ImageSlot ratio="16 / 9" label={project.coverImage.brief ?? project.coverImage.alt} />
             ) : (
               <div className="relative aspect-[16/9] w-full border border-rule bg-ground-subtle">
@@ -99,21 +106,38 @@ export default async function ProjectPage({ params }: Params) {
         <ProjectBlocks project={project} />
       </div>
 
-      {project.gallery && project.gallery.length > 0 ? (
+      {demoCount > 0 ? (
         <section aria-labelledby="galeria" className="pb-14 md:pb-16 lg:pb-20">
           <Container width="wide">
             <Heading level={2} size="sub" id="galeria">
               Demonstração
             </Heading>
-            <div className="mt-8 grid grid-cols-1 gap-8 md:grid-cols-2">
-              {project.gallery.map((img) => (
+            <div className={cn(
+                "mt-8 grid grid-cols-1 gap-8 sm:grid-cols-2",
+                demoCount > 2 && "lg:grid-cols-3",
+              )}>
+              {gallery.map((img) => (
                 <figure key={img.src}>
-                  <div className="relative aspect-[4/3] w-full border border-rule bg-ground-subtle">
-                    <Image src={img.src} alt={img.alt} fill sizes="50vw" className="object-cover" />
-                  </div>
+                  {/* Natural proportion: cropping a before and after pair would cut one side. */}
+                  <Image
+                    src={img.src}
+                    alt={img.alt}
+                    width={img.width}
+                    height={img.height}
+                    sizes="(min-width: 640px) 50vw, 100vw"
+                    className="h-auto w-full border border-rule bg-ground-subtle"
+                  />
                   <figcaption className="mt-3 text-xs text-ink-secondary">{img.alt}</figcaption>
                 </figure>
               ))}
+              {project.video ? (
+                <figure>
+                  <Video video={project.video} />
+                  <figcaption className="mt-3 text-xs text-ink-secondary">
+                    {project.video.description}
+                  </figcaption>
+                </figure>
+              ) : null}
             </div>
           </Container>
         </section>

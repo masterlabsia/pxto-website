@@ -16,7 +16,7 @@ import { PartnerSchema, type Partner } from "./schemas";
  */
 const raw: Partner[] = [
   { name: "Play9ContentGroup", authorized: true },
-  { name: "Casaeaser", authorized: true },
+  { name: "Casa Easier", authorized: true },
 ];
 
 /** Valida na carga do módulo. Dado ruim derruba o build, não uma requisição. */

@@ -312,9 +312,10 @@ Source: `docs/technical/TECHNICAL_ARCHITECTURE.md`.
 1. **Server Components by default.** A client component is a leaf, marked
    `'use client'`, and never wraps server content. Os
    previstos no lançamento eram quatro (menu da navbar, formulário, DefinedTerm, alternador
-   de tema). **Hoje existem seis**, todos folhas: `Navbar` (menu móvel), `ContactForm`,
-   `AnalyticsListener` e `PageEvent` (eventos), `GlowField` (a luz do mouse, 10/11/2026) e
-   `PageTransitions` (transição entre páginas, 11/11/2026, não renderiza nada). A faixa de
+   de tema). **Hoje existem sete**, todos folhas: `Navbar` (menu móvel), `ContactForm`,
+   `AnalyticsListener` e `PageEvent` (eventos), `GlowField` (a luz do mouse, 10/11/2026),
+   `PageTransitions` (transição entre páginas, 11/11/2026, não renderiza nada) e
+   `CompareSlider` (comparação de antes e depois na página de projeto, 24/12/2026). A faixa de
    Parcerias (`PartnersMarquee`) é componente de servidor. `DefinedTerm` e o alternador de
    tema ainda não existem. Cada novo client leaf precisa ser listado aqui.
 2. **Static rendering.** Every page prerenders. The only dynamic surface is the
@@ -734,7 +735,7 @@ brand's entire differentiation is that it does not overclaim.
 O repositório tem aplicação: rotas, componentes, tokens, conteúdo e auditorias.
 
 **A Home segue o protótipo H612 do Stitch** e comunica resultado como serviço
-(a seção Parcerias lista Play9ContentGroup e Casaeaser, com autorização declarada e
+(a seção Parcerias lista Play9ContentGroup e Casa Easier, com autorização declarada e
 comprovante escrito ainda a anexar, ver `docs/parcerias.md`):
 Hero em contêiner arredondado com a luz do mouse, Problema, Posicionamento, Modelo
 de trabalho, Soluções em 4 colunas, Como trabalhamos sem numeração e CTA final em

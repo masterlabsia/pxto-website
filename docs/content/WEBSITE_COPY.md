@@ -349,7 +349,7 @@ aqui: a ordem é a informação. Os cinco nós são iguais, e o Stitch destacava
 `DRAFT`. **Seção nova**, de 11/11/2026. Fica **logo abaixo do Hero**.
 
 > - Play9ContentGroup
-> - Casaeaser
+> - Casa Easier
 
 **Sem título visível** (decidido em 11/11/2026). Existe um `h2` "Parcerias" só para leitor de
 tela. Os nomes passam numa faixa contínua, como o "logo roll" do protótipo, **logo abaixo do
@@ -960,133 +960,58 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 
 ---
 
-# 8. Furniture Visualization — `/projetos/furniture-visualization`
+# 8. Casa Easier — `/projetos/furniture-visualization`
 
-> **Disclosure Level B — Described** (Project Framework §15.2).
-> `STATED BY PXTO`: delivered to a company in the United States. **The client is
-> not identified.**
-> ⚠ **CONFIRMAR:** even the reference to the country is a client attribute and
-> formally requires clearance under §20. If PXTO prefers, remove it — the case
-> works without it.
-> **This page must not be published before §20 sign-off.**
+> **Reescrito em 24/12/2026**, a pedido do responsável, que informou que este
+> projeto é o da Casa Easier e indicou o Instagram da loja como fonte.
+> **Nível A, com nome. Não pode ser publicado antes do sign-off** do §20
+> (registro em `docs/projects/furniture-visualization.md`).
 
-**Metadata** — `DRAFT`
-Title: `Furniture Visualization — PXTO`
-Meta description: `Aplicação web que gera a visualização realista de um móvel dentro de um ambiente a partir de duas fotos. O problema, a abordagem e o que foi construído.`
+`DRAFT`, exceto o Problema, que mantém a substância `FIXED` do PRD §17.
 
----
-
-## 8.1 Hero
-
-Summary `FIXED` in substance — §17.
-
-> # Furniture Visualization
+> # Casa Easier
 >
-> Software · IA e geração de imagens
+> Software. Simulação de ambientes / Geração de imagens
 >
-> Aplicação web que permite enviar imagens de móveis e ambientes para gerar uma
-> visualização realista do móvel inserido no ambiente.
-
-## 8.2 Contexto
-
-`DRAFT` + ⚠ **CONFIRMAR**
-
+> Antes de comprar, a pessoa vê o móvel dentro da foto da própria sala.
+>
 > ## Contexto
 >
-> O projeto foi desenvolvido e entregue para uma empresa nos Estados Unidos, no
-> setor de mobiliário. ⚠ *(sector reference requires confirmation — remove if not
-> cleared)*
+> A Casa Easier é uma loja que vende móveis pela internet e atende pelo WhatsApp.
 >
-> A necessidade partia de uma limitação conhecida de quem vende móveis a
-> distância: por melhor que seja a foto do produto, ela não responde à única
-> pergunta que importa para o comprador — como isso ficaria no meu espaço?
-
-## 8.3 Problema
-
-Substance `FIXED` — §17.
-
 > ## Problema
 >
 > Permitir que usuários visualizem de maneira mais concreta como determinado móvel
-> pode se encaixar em um ambiente.
+> pode se encaixar em um ambiente. Ver o produto isolado e imaginar o produto no
+> lugar são coisas diferentes.
 >
-> Ver o produto isolado e imaginar o produto no lugar são coisas diferentes. Entre
-> as duas existe uma distância que texto, medida e foto de catálogo não cobrem.
-> `DRAFT`
-
-## 8.4 Desafio
-
-`DRAFT` + ⚠ **CONFIRMAR** — not documented in the PRD.
-
-> ## Desafio
->
-> O resultado precisava ser convincente. Uma composição que pareça montada resolve
-> menos do que não mostrar nada: transfere para o usuário a dúvida que deveria
-> eliminar.
->
-> Isso significa combinar duas imagens de origens completamente diferentes — o
-> móvel e o ambiente, fotografados em condições distintas — e produzir uma
-> terceira imagem coerente, respeitando escala, perspectiva e iluminação.
-
-## 8.5 Solução
-
-Substance `FIXED` — §17.
-
 > ## Solução
 >
-> Uma aplicação que combina entrada visual, processamento por inteligência
-> artificial e geração de imagens.
+> Um simulador com inteligência artificial que parte de duas imagens, a foto do
+> ambiente e a foto do móvel, e gera uma terceira: o móvel aplicado naquele espaço.
 >
-> O usuário envia as duas fotos. A aplicação interpreta o móvel e o ambiente,
-> processa a combinação e devolve a visualização do produto naquele espaço.
-> `DRAFT` ⚠ **CONFIRMAR**
-
-## 8.6 Como funciona
-
-Flow `FIXED` — §17.
-
 > ## Como funciona
 >
-> **1 · Foto do móvel** — O usuário envia a imagem do produto.
-> **2 · Foto do ambiente** — O usuário envia a foto do espaço real.
-> **3 · Processamento** — A aplicação interpreta as duas imagens e gera a
-> composição.
-> **4 · Ambiente visualizado** — O resultado mostra o móvel inserido no ambiente.
+> A pessoa envia a foto do ambiente pelo WhatsApp e escolhe um móvel do catálogo. A
+> loja faz a simulação e devolve a imagem com o móvel no lugar. A decisão de compra
+> vem depois.
 >
-> ⚠ **CONFIRMAR** — step descriptions are drafted from §17's flow diagram.
-
-## 8.7 Tecnologia / capacidades
-
-Capabilities `FIXED` — §17's "Objetivo do case".
-
 > ## Capacidades aplicadas
 >
 > - Inteligência artificial
 > - Processamento de imagens
 > - Geração de imagens
-> - Desenvolvimento de aplicações web
-> - Integração de diferentes tecnologias
+>
+> ## Demonstração
+>
+> Um par de foto original e simulação, e um vídeo curto sem som.
 
-> ⚠ **No concrete technology names appear here.** The PRD documents capabilities,
-> not a stack (§17). Listing specific models, frameworks or services requires
-> confirmation by PXTO (§53, Project Framework §10).
+**Comparação no topo** (`CompareSlider`), legendas: `Antes: a foto original` e
+`Depois: a simulação gerada por IA`.
 
-## 8.8 Resultado
+**Desafio e Resultado: omitidos.** Nada documentado nem liberado.
 
-> **OMITTED.** No results are documented and none is cleared (§20; Project
-> Framework §11). **Do not write this block.** Omission is correct; an invented
-> outcome would discredit the portfolio.
-
-## 8.9 Galeria / demonstração
-
-> ⟦PLACEHOLDER⟧ — §17 requests the visual demonstration
-> (`móvel + ambiente → processamento → resultado`). **Requires real assets from
-> PXTO.** No mockups, no stock imagery, no invented interface (Project Framework
-> §12.3). Assets must contain no client-identifying detail.
-
-## 8.10 CTA
-
-`DRAFT`
+**CTA** — `DRAFT`
 
 > ## Tem uma ideia que precisa virar produto?
 >
