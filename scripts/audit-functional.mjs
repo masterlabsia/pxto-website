@@ -145,7 +145,7 @@ else if (await hp.isVisible()) fail("form", "honeypot visível");
 const sm = await page.goto(BASE + "/sitemap.xml");
 if (sm?.status() !== 200) fail("sitemap", `status ${sm?.status()}`);
 const smText = await page.content();
-for (const must of ["/solucoes/integracoes", "/projetos/meu-giro", "/sobre", "/contato"]) {
+for (const must of ["/solucoes/integracoes", "/projetos/meu-giro", "/projetos/furniture-visualization", "/projetos/ai-interior-designer", "/sobre", "/contato"]) {
   if (!smText.includes(must)) fail("sitemap", `${must} ausente`);
 }
 if (smText.includes("/design-system")) fail("sitemap", "/design-system não deveria estar no sitemap");

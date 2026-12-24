@@ -1,10 +1,10 @@
 import type { Project } from "../schemas";
 
 /**
- * Developed as a delivered solution. No client narrative is constructed
- * around it (stated by PXTO). Nothing here claims an engagement.
+ * PXTO's own project, with no client (stated by PXTO on 2026-12-24). Nothing
+ * here claims an engagement. Cleared the same day; the cover is still pending.
  *
- * published: false. Pending the PROJECT_FRAMEWORK section 20 checklist.
+ * Editorial record: docs/projects/ai-interior-designer.md
  */
 export const aiInteriorDesigner: Project = {
   slug: "ai-interior-designer",
@@ -35,7 +35,7 @@ export const aiInteriorDesigner: Project = {
     pending: true,
   },
 
-  published: false,
+  published: true,
   featured: true,
   order: 3,
 };

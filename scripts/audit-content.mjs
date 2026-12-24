@@ -13,7 +13,7 @@ const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/automacao",
   "/solucoes/software", "/solucoes/sites", "/projetos",
   // Só projetos publicados têm rota. Ao publicar um projeto, inclua a rota aqui.
-  "/projetos/meu-giro", "/sobre", "/contato",
+  "/projetos/meu-giro", "/projetos/furniture-visualization", "/projetos/ai-interior-designer", "/sobre", "/contato",
 ];
 
 /** PRD 7 and BRAND_FOUNDATION 13. Word-boundary matched. */

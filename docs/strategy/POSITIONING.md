@@ -545,8 +545,8 @@ alternative is invention (§53).
 
 | Proof | Status |
 | --- | --- |
-| **Furniture Visualization** (§17) — AI / Web App / Image Generation | Documented in the PRD. **Disclosure not yet cleared** (§20). Client name may not be used without authorisation (§17.1) |
-| **AI Interior Designer** (§18) — AI / Computer Vision / Conversational Assistant | Documented in the PRD. **Disclosure not yet cleared** (§20) |
+| **Furniture Visualization** (§17) — AI / Web App / Image Generation | Documented in the PRD. Publicado como **Casa Easier** em 24/12/2026, ver `docs/projects/furniture-visualization.md` |
+| **AI Interior Designer** (§18) — AI / Computer Vision / Conversational Assistant | Projeto próprio, publicado em 24/12/2026, ver `docs/projects/ai-interior-designer.md` |
 | **The website itself** | Once built to the PRD's own standard — performance, accessibility, SEO, responsiveness (§35–§37, §50) — the site is direct, verifiable evidence of the **Sites** capability. A visitor evaluates it while reading it |
 | **The clarity of the offer** | How precisely PXTO describes the buyer's problem is itself evidence of understanding it (§13) |
 | **Demonstrated reasoning** | Project pages showing context → problem → challenge → solution → how it works (§21) prove thinking, which is what §16 asks the section to demonstrate |
