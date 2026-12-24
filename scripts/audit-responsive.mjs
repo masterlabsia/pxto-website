@@ -12,7 +12,7 @@ import { chromium } from "playwright";
 const BASE = process.argv[2] ?? "http://localhost:5000";
 const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/sites",
-  "/projetos", "/projetos/furniture-visualization", "/sobre", "/contato",
+  "/projetos", "/projetos/meu-giro", "/sobre", "/contato",
 ];
 const VIEWPORTS = [
   { name: "320", w: 320, h: 800 },

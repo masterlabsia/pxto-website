@@ -11,7 +11,7 @@
 import { chromium } from "playwright";
 
 const BASE = process.argv[2] ?? "http://localhost:4777";
-const ROUTES = ["/", "/solucoes", "/solucoes/integracoes", "/projetos", "/projetos/furniture-visualization", "/sobre", "/contato"];
+const ROUTES = ["/", "/solucoes", "/solucoes/integracoes", "/projetos", "/projetos/meu-giro", "/sobre", "/contato"];
 
 const BUDGET = {
   lcpMs: 2000,

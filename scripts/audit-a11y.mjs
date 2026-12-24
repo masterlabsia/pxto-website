@@ -13,7 +13,7 @@ const BASE = process.argv[2] ?? "http://localhost:4555";
 const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/automacao",
   "/solucoes/software", "/solucoes/sites", "/projetos",
-  "/projetos/furniture-visualization", "/sobre", "/contato",
+  "/projetos/meu-giro", "/sobre", "/contato",
 ];
 
 function luminance([r, g, b]) {
