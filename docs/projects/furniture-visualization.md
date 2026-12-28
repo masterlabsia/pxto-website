@@ -22,9 +22,13 @@ público da loja, `@casaeasier`.
 **Esclarecido pelo responsável em 24/12/2026:** é o mesmo projeto do registro
 anterior, e o produto opera no Brasil.
 
-**A confirmar:** se o projeto pode ser descrito como aplicação web. Até lá o texto diz
-"simulador", e "Desenvolvimento de aplicações web" e "Integração de diferentes
-tecnologias" ficam fora das capacidades.
+**Esclarecido pelo responsável em 28/12/2026:** a PXTO fez uma aplicação web simples, em
+que se subiam as fotos e o sistema as tratava. Era para uso da equipe comercial da loja.
+Por isso "Desenvolvimento de aplicações web" entrou nas capacidades. "Integração de
+diferentes tecnologias" segue fora.
+
+**Fonte dos fatos:** desde 28/12/2026 o texto segue só o relato do responsável. As frases
+sobre venda pela internet, atendimento pelo WhatsApp e catálogo saíram da página.
 
 ## Disclosure
 
@@ -46,7 +50,10 @@ Baixada do Instagram em 24/12/2026, com o login e o pedido do responsável.
 | `cover.avif` (só no card) | `/p/Da3ss-AEdO0/`, slide 2 | Só o par de cima |
 | `comparacao-antes.avif`, `comparacao-depois.avif` | `/p/DWHm-xpESi-/`, slide 2 | Corte sem as etiquetas, 1080x496, com a simulação alinhada à foto original |
 | `rack.avif` | `/p/DWHm-xpESi-/`, slide 4 | Corte sem as etiquetas, 1016x1016 |
-| `demonstracao.mp4` e poster | `/reel/DaOPN42xPx_/` | **Áudio removido**: a trilha é música comercial |
+| `apresentacao.mp4`, `.vtt` e poster | Vídeo da PXTO, aprovado e postado no Instagram da PXTO em 28/12/2026 | Feito com as imagens desta tabela e um recorte do par do sofá vermelho. Narração por voz sintética, roteiro aprovado pelo responsável, sem música. No quadro "O móvel", o recorte é da própria simulação, não a foto usada como entrada |
+
+O clipe mudo de 8 segundos (`demonstracao.mp4`, `/reel/DaOPN42xPx_/`) saiu da página em
+28/12/2026, substituído pelo vídeo acima.
 
 **São imagens de demonstração** que os sócios usam como portfólio, não fotos de
 clientes da loja (informado pelo responsável em 24/12/2026). Por isso a etiqueta

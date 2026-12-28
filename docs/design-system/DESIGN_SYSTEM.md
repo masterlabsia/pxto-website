@@ -1134,7 +1134,7 @@ first, then composites, then page-specific.
 | **A11y** | Captions where speech exists. Controls keyboard operable. Never autoplay with sound |
 | **Rules** | Lazy loaded, poster image required, respects reduced motion for any autoplay |
 | **Never** | Background video. Autoplay as decoration |
-| **Implementação** | `src/components/ui/Video.tsx`, desde 24/12/2026. Quadro quadrado, `preload="none"`, sem faixa de áudio, descrição como nome acessível e legenda. Usado só na seção Demonstração da página de projeto |
+| **Implementação** | `src/components/ui/Video.tsx`, desde 24/12/2026. Quadro quadrado, ou 9:16 com largura máxima `max-w-sm` quando o poster é vertical (28/12/2026). `preload="none"`. Mudo, a menos que tenha `captions` (faixa WebVTT), obrigatória quando há fala. Descrição como nome acessível e legenda. Usado só na seção Demonstração da página de projeto |
 
 ### CompareSlider
 

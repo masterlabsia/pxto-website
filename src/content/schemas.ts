@@ -53,6 +53,8 @@ export const VideoSchema = z.object({
   description: z.string().min(1),
   /** Required: the page must work without playing the video. */
   poster: ImageSchema,
+  /** WebVTT track. Required when there is speech: without it the video stays muted. */
+  captions: z.object({ src: z.string().min(1) }).optional(),
 });
 export type PxtoVideo = z.infer<typeof VideoSchema>;
 

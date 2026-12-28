@@ -22,15 +22,16 @@ export const furnitureVisualization: Project = {
     "Antes de comprar, a pessoa vê o móvel dentro da foto da própria sala.",
 
   context:
-    "A Casa Easier é uma loja que vende móveis pela internet e atende pelo WhatsApp.",
+    "A Casa Easier é uma loja de móveis. O produto foi feito para a equipe comercial dela.",
   problem:
     "Permitir que usuários visualizem de maneira mais concreta como determinado móvel pode se encaixar em um ambiente. Ver o produto isolado e imaginar o produto no lugar são coisas diferentes.",
   solution:
-    "Um simulador com inteligência artificial que parte de duas imagens, a foto do ambiente e a foto do móvel, e gera uma terceira: o móvel aplicado naquele espaço.",
+    "Uma aplicação web simples, com inteligência artificial, que parte de duas imagens, a foto do ambiente e a foto do móvel, e gera uma terceira: o móvel aplicado naquele espaço.",
   process:
-    "A pessoa envia a foto do ambiente pelo WhatsApp e escolhe um móvel do catálogo. A loja faz a simulação e devolve a imagem com o móvel no lugar. A decisão de compra vem depois.",
+    "A equipe comercial sobe a foto do ambiente e a foto do móvel. O sistema trata as duas e gera a imagem com o móvel no lugar.",
 
   technologies: [
+    "Desenvolvimento de aplicações web",
     "Inteligência artificial",
     "Processamento de imagens",
     "Geração de imagens",
@@ -67,15 +68,16 @@ export const furnitureVisualization: Project = {
     },
   ],
   video: {
-    src: "/images/projects/furniture-visualization/demonstracao.mp4",
+    src: "/images/projects/furniture-visualization/apresentacao.mp4",
     description:
-      "Vídeo sem som: uma parede vazia e, em seguida, a simulação com um aparador no mesmo lugar.",
+      "Vídeo narrado, de 42 segundos, com legendas: o que a PXTO desenvolveu para a Casa Easier e como funciona.",
     poster: {
-      src: "/images/projects/furniture-visualization/demonstracao-poster.avif",
-      alt: "Simulação com um aparador encostado na parede.",
+      src: "/images/projects/furniture-visualization/apresentacao-poster.avif",
+      alt: "Capa do vídeo: a mesma sala dividida ao meio, com a foto original de um sofá bege e a simulação com um sofá cinza.",
       width: 720,
       height: 1280,
     },
+    captions: { src: "/images/projects/furniture-visualization/apresentacao.vtt" },
   },
 
   published: true,
