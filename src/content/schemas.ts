@@ -180,6 +180,8 @@ export const ProjectSchema = z
     /** Requires a signed disclosure checklist. FRAMEWORK 20. */
     published: z.boolean(),
     featured: z.boolean(),
+    /** Keeps the page and its sitemap entry, but no card appears anywhere. */
+    unlisted: z.boolean().optional(),
     order: z.number().int().optional(),
     seo: z
       .object({ title: z.string(), description: z.string() })

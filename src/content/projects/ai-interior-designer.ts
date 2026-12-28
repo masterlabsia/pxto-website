@@ -37,5 +37,7 @@ export const aiInteriorDesigner: Project = {
 
   published: true,
   featured: true,
-  order: 3,
+  // Page kept, card hidden: PXTO decision of 2026-12-28.
+  unlisted: true,
+  order: 4,
 };

@@ -5,7 +5,8 @@ category: AI / Computer Vision / Conversational Assistant
 solutions: [Software]
 published: true
 featured: true
-order: 3
+unlisted: true
+order: 4
 ---
 
 # AI Interior Designer
@@ -70,4 +71,6 @@ Data:                  24/12/2026
 Fonte da autorização:  projeto próprio
 ```
 
-**Estado atual:** `published: true` desde 24/12/2026.
+**Estado atual:** `published: true` desde 24/12/2026. Em 28/12/2026 o responsável
+pediu para tirá-lo das listagens (`unlisted: true`): a página e a entrada no sitemap
+continuam, e nenhum card leva a ela.

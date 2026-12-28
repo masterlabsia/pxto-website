@@ -5,7 +5,7 @@ import { ProjectCard } from "@/components/ui/ProjectCard";
 import { CTA } from "@/components/ui/CTA";
 import { buildMetadata } from "@/lib/metadata";
 import { projetosPage } from "@/content/pages/projetos";
-import { getPublishedProjects } from "@/content/projects";
+import { getListedProjects } from "@/content/projects";
 
 export const metadata: Metadata = buildMetadata({ ...projetosPage.meta, path: "/projetos" });
 
@@ -22,7 +22,7 @@ export const metadata: Metadata = buildMetadata({ ...projetosPage.meta, path: "/
  * not be published until at least one project clears the section 20 checklist.
  */
 export default function ProjetosPage() {
-  const projects = getPublishedProjects();
+  const projects = getListedProjects();
   const p = projetosPage;
 
   return (

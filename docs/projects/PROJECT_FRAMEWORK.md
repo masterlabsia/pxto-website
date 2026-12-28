@@ -87,6 +87,7 @@ missing in SITEMAP §7.2).
 | `video` ✚ | asset ref | No | Yes | §13 |
 | `featured` | boolean | **Yes** | — | §19 |
 | `published` ✚ | boolean | **Yes** | — | §1.3 |
+| `unlisted` ✚ | boolean | No | — | Mantém a rota e o sitemap, mas tira o card de todas as listagens |
 | `order` ✚ | number | No | — | Deterministic ordering |
 | `solutions` ✚ | enum[] | **Yes** | Yes | Which capabilities this demonstrates (SITEMAP §4.3) |
 | `seo` ✚ | object | No | Yes | `title`, `description`; falls back to `title` / `summary` |

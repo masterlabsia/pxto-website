@@ -84,8 +84,9 @@ Consequences:
 - **Credibility comes from the design and the reasoning**, because the copy
   claims nothing. Under-designing is a positioning failure, not just an aesthetic
   one. So is over-designing.
-- **Three projects are published** (24/12/2026): Meu Giro, Casa Easier (slug
-  `furniture-visualization`) and AI Interior Designer. The last two are
+- **Four projects are published** (28/12/2026): Meu Giro, Casa Easier (slug
+  `furniture-visualization`), Apagô and AI Interior Designer. The last one has no
+  card anywhere (`unlisted`), only its page. Casa Easier and AI Interior Designer are
   AI-categorised, which pulls the brand toward "AI company", which the
   positioning forbids.
 - **The website is the primary lead generation tool.** Every page routes toward
