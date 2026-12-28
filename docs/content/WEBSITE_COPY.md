@@ -927,7 +927,12 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 > Software
 > Antes de comprar, a pessoa vê o móvel dentro da foto da própria sala.
 
-**Card: AI Interior Designer**
+**Card: Apagô**
+> **Apagô**
+> Automação
+> Faltou luz: a pessoa avisa pelo Telegram, e um robô abre o chamado no site da distribuidora e devolve o protocolo.
+
+**Card: AI Interior Designer** (fora das listagens desde 28/12/2026, a página continua no ar)
 > **AI Interior Designer**
 > Software
 > A foto de um ambiente vira ponto de partida para decisões de design.
@@ -1118,6 +1123,56 @@ Capabilities `FIXED` — §18's "Objetivo do case".
 > ## Tem um problema que envolve interpretar informação?
 >
 > **[Quero conversar sobre meu projeto]**
+
+---
+
+# 9A. Apagô: `/projetos/apago`
+
+> Escrito em 28/12/2026 a partir do repositório do projeto. A distribuidora não é
+> nomeada. Registro em `docs/projects/apago.md`.
+
+`DRAFT`
+
+> # Apagô
+>
+> Automação. Bot no Telegram / Robô de navegador
+>
+> Faltou luz: a pessoa avisa pelo Telegram, e um robô abre o chamado no site da distribuidora e devolve o protocolo.
+>
+> ## Contexto
+>
+> Um projeto da própria PXTO, criado para registrar quedas de luz sem preencher o formulário à mão a cada vez.
+>
+> ## Problema
+>
+> Registrar uma falta de luz pelo site da distribuidora pede CPF, CEP, escolha da instalação, ponto de referência, telefone e descrição. São várias etapas, preenchidas justamente quando a casa está sem energia. E, sem anotar, ninguém sabe depois quantas quedas houve nem quanto tempo duraram.
+>
+> ## Desafio
+>
+> O formulário foi feito para uma pessoa, não para outro sistema. Os campos aparecem aos poucos, e alguns só aceitam o valor depois que a digitação termina. Um erro ali tem consequência: pode abrir um chamado repetido, ou deixar alguém contando com um chamado que não existe.
+>
+> ## Solução
+>
+> Um bot no Telegram para a pessoa e um robô de navegador para o formulário. O bot pergunta se falta luz só no imóvel ou na rua toda, e nada é enviado antes dessa resposta. Só pode haver uma queda aberta por vez, o que evita chamado repetido. Quando o robô não consegue confirmar o protocolo, ele avisa e pede para conferir antes de abrir outro.
+>
+> ## Como funciona
+>
+> A pessoa toca em Caiu e responde à pergunta. O horário fica registrado, e o robô abre o site da distribuidora, preenche o formulário e registra o chamado. A imagem da tela e o número do protocolo voltam para a mesma conversa. Quando a luz volta, outro toque encerra a queda. O relatório do mês soma as quedas e o tempo sem luz.
+>
+> ## Resultado
+>
+> O robô já registrou chamados no site da distribuidora e trouxe o protocolo de volta para a conversa.
+>
+> ## Capacidades aplicadas
+>
+> - Automação de navegador
+> - Bot no Telegram
+> - Integração entre serviços
+> - Registro e relatório de ocorrências
+>
+> ## Demonstração
+>
+> Gravação de uma abertura real, sem som e com cortes na espera: o toque em Caiu, a pergunta, o protocolo recebido e o toque em Voltou. O número do protocolo foi coberto.
 
 ---
 

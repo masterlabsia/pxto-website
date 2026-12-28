@@ -1,6 +1,7 @@
 import { ProjectSchema, type Project, type SolutionSlug } from "../schemas";
 import { furnitureVisualization } from "./furniture-visualization";
 import { aiInteriorDesigner } from "./ai-interior-designer";
+import { apago } from "./apago";
 import { gestaoDeContratos } from "./gestao-de-contratos";
 import { meuGiro } from "./meu-giro";
 
@@ -15,6 +16,7 @@ import { meuGiro } from "./meu-giro";
 const all: Project[] = [
   furnitureVisualization,
   aiInteriorDesigner,
+  apago,
   gestaoDeContratos,
   meuGiro,
 ].map((p) =>
@@ -33,8 +35,13 @@ export function getPublishedProjects(): Project[] {
   return all.filter((p) => p.published).sort(byOrder);
 }
 
+/** Published projects that get a card. Routes and sitemap use the full list. */
+export function getListedProjects(): Project[] {
+  return getPublishedProjects().filter((p) => !p.unlisted);
+}
+
 export function getFeaturedProjects(): Project[] {
-  return getPublishedProjects().filter((p) => p.featured);
+  return getListedProjects().filter((p) => p.featured);
 }
 
 export function getProject(slug: string): Project | null {
@@ -42,5 +49,5 @@ export function getProject(slug: string): Project | null {
 }
 
 export function getProjectsBySolution(solution: SolutionSlug): Project[] {
-  return getPublishedProjects().filter((p) => p.solutions.includes(solution));
+  return getListedProjects().filter((p) => p.solutions.includes(solution));
 }

@@ -14,7 +14,7 @@ import { PageEvent } from "@/components/analytics/PageEvent";
 import { JsonLd, creativeWorkJsonLd, breadcrumbJsonLd } from "@/lib/jsonld";
 import { cn } from "@/lib/cn";
 import { buildMetadata } from "@/lib/metadata";
-import { getProject, getPublishedProjects } from "@/content/projects";
+import { getListedProjects, getProject, getPublishedProjects } from "@/content/projects";
 import { getSolution } from "@/content/solutions";
 
 /**
@@ -51,7 +51,7 @@ export default async function ProjectPage({ params }: Params) {
   const capabilityName = capability ? getSolution(capability)?.name : undefined;
   const gallery = project.gallery ?? [];
   const demoCount = gallery.length + (project.video ? 1 : 0);
-  const others = getPublishedProjects().filter((p) => p.slug !== project.slug);
+  const others = getListedProjects().filter((p) => p.slug !== project.slug);
 
   return (
     <>
