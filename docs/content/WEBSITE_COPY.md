@@ -962,6 +962,8 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 > projeto é o da Casa Easier e indicou o Instagram da loja como fonte.
 > **Nível A, com nome.** Publicado em 24/12/2026
 > (registro em `docs/projects/furniture-visualization.md`).
+> **Contexto, Solução e Como funciona revistos em 28/12/2026:** o texto passou a
+> seguir o relato do responsável sobre o que foi construído.
 
 `DRAFT`, exceto o Problema, que mantém a substância `FIXED` do PRD §17.
 
@@ -973,7 +975,7 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 >
 > ## Contexto
 >
-> A Casa Easier é uma loja que vende móveis pela internet e atende pelo WhatsApp.
+> A Casa Easier é uma loja de móveis. O produto foi feito para a equipe comercial dela.
 >
 > ## Problema
 >
@@ -983,24 +985,25 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 >
 > ## Solução
 >
-> Um simulador com inteligência artificial que parte de duas imagens, a foto do
-> ambiente e a foto do móvel, e gera uma terceira: o móvel aplicado naquele espaço.
+> Uma aplicação web simples, com inteligência artificial, que parte de duas imagens, a
+> foto do ambiente e a foto do móvel, e gera uma terceira: o móvel aplicado naquele espaço.
 >
 > ## Como funciona
 >
-> A pessoa envia a foto do ambiente pelo WhatsApp e escolhe um móvel do catálogo. A
-> loja faz a simulação e devolve a imagem com o móvel no lugar. A decisão de compra
-> vem depois.
+> A equipe comercial sobe a foto do ambiente e a foto do móvel. O sistema trata as duas
+> e gera a imagem com o móvel no lugar.
 >
 > ## Capacidades aplicadas
 >
+> - Desenvolvimento de aplicações web
 > - Inteligência artificial
 > - Processamento de imagens
 > - Geração de imagens
 >
 > ## Demonstração
 >
-> Um par de foto original e simulação, e um vídeo curto sem som.
+> Um par de foto original e simulação, e o vídeo narrado de 42 segundos publicado no
+> Instagram da PXTO, com legendas.
 
 **Comparação no topo** (`CompareSlider`), legendas: `Antes: a foto original` e
 `Depois: a simulação gerada por IA`.
