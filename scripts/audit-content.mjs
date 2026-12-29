@@ -13,7 +13,7 @@ const ROUTES = [
   "/", "/solucoes", "/solucoes/integracoes", "/solucoes/automacao",
   "/solucoes/software", "/solucoes/sites", "/projetos",
   // Só projetos publicados têm rota. Ao publicar um projeto, inclua a rota aqui.
-  "/projetos/meu-giro", "/projetos/furniture-visualization", "/projetos/ai-interior-designer", "/projetos/apago", "/projetos/gestao-de-pessoas", "/sobre", "/contato",
+  "/projetos/meu-giro", "/projetos/furniture-visualization", "/projetos/ai-interior-designer", "/projetos/apago", "/sobre", "/contato",
 ];
 
 /** PRD 7 and BRAND_FOUNDATION 13. Word-boundary matched. */
@@ -34,13 +34,6 @@ const BANNED_CTA = ["saiba mais", "clique aqui", "solicite agora"];
  * o bloqueio continua. Registro em docs/parcerias.md.
  */
 const AUTHORIZED_PARTNERS = ["Play9ContentGroup", "Casa Easier"];
-
-/**
- * Empresa que o responsável autorizou citar no case dela, em 29/12/2026. Vale
- * SOMENTE na rota indicada e só para o nome inteiro. Registro em
- * docs/projects/gestao-de-pessoas.md.
- */
-const AUTHORIZED_ON_ROUTE = { "/projetos/gestao-de-pessoas": /\bPlay9\b/g };
 
 /** Confidential client material that must never surface. */
 const CONFIDENTIAL = [
@@ -109,9 +102,7 @@ for (const route of ROUTES) {
   });
   let partnersScrubbed = partnersText;
   for (const name of AUTHORIZED_PARTNERS) partnersScrubbed = partnersScrubbed.split(name).join("");
-  const authorizedHere = AUTHORIZED_ON_ROUTE[route];
-  const outsideScrubbed = authorizedHere ? outsidePartners.replace(authorizedHere, "") : outsidePartners;
-  const confidentialScope = (outsideScrubbed + "\n" + partnersScrubbed).toLowerCase();
+  const confidentialScope = (outsidePartners + "\n" + partnersScrubbed).toLowerCase();
 
   // Em-dash and en-dash: zero tolerance.
   const dashes = (text.match(/[—–]/g) ?? []).length;

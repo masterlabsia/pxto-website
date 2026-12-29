@@ -53,7 +53,6 @@ components, no visual decisions.
 | `furniture-visualization` | Furniture Visualization (§17) | **Not cleared** (§20) |
 | `ai-interior-designer` | AI Interior Designer (§18) | Publicado, fora das listagens (`unlisted`, 28/12/2026) |
 | `apago` | Apagô | Publicado, liberado em 28/12/2026 |
-| `gestao-de-pessoas` | Gestão de pessoas | Publicado, liberado em 29/12/2026 |
 
 Neither project has passed the publication checklist. **Routes exist in the
 architecture; the pages must not be published until clearance is granted**
@@ -114,7 +113,6 @@ Decidido em 23/12/2026 pelo responsável.
 │   ├── /projetos/furniture-visualization
 │   ├── /projetos/ai-interior-designer
 │   ├── /projetos/apago
-│   ├── /projetos/gestao-de-pessoas
 │   └── /projetos/[slug]             ← new projects, no structural change (§42, §56)
 │
 ├── /sobre                           Sobre

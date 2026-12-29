@@ -3,7 +3,6 @@ import { furnitureVisualization } from "./furniture-visualization";
 import { aiInteriorDesigner } from "./ai-interior-designer";
 import { apago } from "./apago";
 import { gestaoDeContratos } from "./gestao-de-contratos";
-import { gestaoDePessoas } from "./gestao-de-pessoas";
 import { meuGiro } from "./meu-giro";
 
 /**
@@ -19,7 +18,6 @@ const all: Project[] = [
   aiInteriorDesigner,
   apago,
   gestaoDeContratos,
-  gestaoDePessoas,
   meuGiro,
 ].map((p) =>
   ProjectSchema.parse(p),
