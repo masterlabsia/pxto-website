@@ -922,6 +922,11 @@ Title and subtitle `FIXED` — §16. Intro `DRAFT`.
 
 `DRAFT` — structure per Project Framework §18.
 
+**Card: Gestão de pessoas**
+> **Gestão de pessoas**
+> Software
+> Contratar uma pessoa parece uma tarefa só. São seis etapas, e depois ainda vêm folha, mudanças de cargo, benefícios e encerramento. Um sistema liga tudo isso em um cadastro só.
+
 **Card: Casa Easier**
 > **Casa Easier**
 > Software
@@ -1176,6 +1181,52 @@ Capabilities `FIXED` — §18's "Objetivo do case".
 > ## Demonstração
 >
 > Gravação de uma abertura real, sem som e com cortes na espera: o toque em Caiu, a pergunta, o protocolo recebido e o toque em Voltou. O número do protocolo foi coberto.
+
+---
+
+# 9B. Gestão de pessoas: `/projetos/gestao-de-pessoas`
+
+> Escrito em 29/12/2026. A empresa é nomeada só nesta página. Registro em
+> `docs/projects/gestao-de-pessoas.md`.
+
+`DRAFT`
+
+> # Gestão de pessoas
+>
+> Software. Sistema interno / Processos
+>
+> Contratar uma pessoa parece uma tarefa só. São seis etapas, e depois ainda vêm folha, mudanças de cargo, benefícios e encerramento. Um sistema liga tudo isso em um cadastro só.
+>
+> ## Contexto
+>
+> A PXTO desenvolveu o sistema para a Play9, um grupo de empresas. Ele acompanha a vida de cada pessoa na empresa, da proposta ao encerramento do contrato.
+>
+> ## Problema
+>
+> O processo vivia entre uma planilha e uma ferramenta genérica de tarefas. Nenhuma das duas foi feita para ele. Só a contratação tem seis etapas, e depois dela ainda vêm a folha, as mudanças de cargo, os benefícios e o encerramento.
+>
+> ## Desafio
+>
+> As partes dependem umas das outras: o que muda no contrato de uma pessoa precisa chegar na folha. E os dados são sensíveis, então não basta reunir tudo em uma tela. Cada perfil só pode ver o que precisa.
+>
+> ## Solução
+>
+> Um sistema desenhado a partir do processo, com um cadastro único da pessoa no centro. Contratação, vagas, folha, mudanças de cargo, benefícios e encerramento usam esse mesmo cadastro. O CPF aparece mascarado, e quem revela o número fica registrado.
+>
+> ## Como funciona
+>
+> A pessoa recebe um link, vê a proposta, aceita e envia os dados. A contratação segue por seis etapas, dos documentos até os acessos, cada uma com responsável e prazo. Depois disso, a ficha guarda o histórico, a mudança de cargo passa por aprovação, a folha é conferida e fechada todo mês, e o encerramento traz um cálculo sugerido. Os painéis avisam o que precisa de atenção.
+>
+> ## Capacidades aplicadas
+>
+> - Desenvolvimento de software sob medida
+> - Modelagem de processo
+> - Controle de acesso por perfil
+> - Registro de atividades
+>
+> ## Demonstração
+>
+> Vídeo narrado, de 1 minuto e 40 segundos, com legendas: o processo inteiro, em telas de um ambiente de teste com dados fictícios.
 
 ---
 
