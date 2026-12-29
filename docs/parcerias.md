@@ -15,6 +15,7 @@ o registro, nunca liberar.
 | --- | --- | --- | --- | --- | --- |
 | Play9ContentGroup | `Play9ContentGroup`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 11/11/2026. **Comprovante escrito: a anexar** | Não | 11/11/2026 |
 | Casa Easier | `Casa Easier`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 11/11/2026. **Comprovante escrito: a anexar** | Não | 11/11/2026 |
+| Governo do Estado do Rio de Janeiro | `Governo do Estado do Rio de Janeiro`, só texto | **Não informada.** O responsável usou a palavra "parceria" | **Declarada** pelo responsável em 29/12/2026. **Comprovante escrito: a anexar** | Não | 29/12/2026 |
 
 ## Pendências do responsável
 
